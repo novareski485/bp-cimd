@@ -1,5 +1,5 @@
 {
- "client_id": "https://raw.githubusercontent.com/novareski485/bp-cimd/main/client.json",
+ "client_id": "https://cdn.jsdelivr.net/gh/novareski485/bp-cimd@main/client.json",
  "client_name": "ZZPROBE7f3a Client Metadata Test",
  "client_uri": "https://blindpay.com",
  "redirect_uris": [
