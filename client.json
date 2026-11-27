@@ -1,0 +1,16 @@
+{
+ "client_id": "https://raw.githubusercontent.com/novareski485/bp-cimd/main/client.json",
+ "client_name": "ZZPROBE7f3a Client Metadata Test",
+ "client_uri": "https://blindpay.com",
+ "redirect_uris": [
+  "https://example.com/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
